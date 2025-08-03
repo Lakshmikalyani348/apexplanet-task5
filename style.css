@@ -1,0 +1,120 @@
+/* Reset styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #fff1eb, #ace0f9); /* light peach to soft sky */
+  color: #2c2c2c;
+  min-height: 100vh;
+  padding: 0 20px;
+}
+
+/* Glass container */
+.container {
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(8px);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Navigation bar */
+nav {
+  background: rgba(255, 255, 255, 0.8);
+  padding: 16px 30px;
+  margin-bottom: 40px;
+  text-align: center;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+nav a {
+  text-decoration: none;
+  color: #444;
+  margin: 0 20px;
+  font-weight: 600;
+  padding: 10px 15px;
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #ffefff; /* soft light pink */
+  color: #d45f8f;
+}
+
+/* Headings */
+h1, h2 {
+  color: #3e3e3e;
+  margin-bottom: 20px;
+}
+
+/* Paragraph */
+p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+/* Form styles */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #f9f9f9;
+  font-size: 16px;
+  transition: 0.2s ease;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #f3a1c7;
+  outline: none;
+}
+
+/* Buttons */
+button, input[type="submit"] {
+  background: linear-gradient(to right, #fbc2eb, #a6c1ee); /* pink to purple blend */
+  color: #fff;
+  padding: 12px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover,
+input[type="submit"]:hover {
+  background: linear-gradient(to right, #f7a8da, #9cc2ff);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 14px;
+  color: #777;
+}
+
+
+
+
+
+
+
+
